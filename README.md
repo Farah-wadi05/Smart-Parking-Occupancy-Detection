@@ -51,5 +51,6 @@ Grad-CAM was implemented using the last convolutional block of ResNet18 to visua
 
 
 ## Reference
-Almeida et al. (2015). PKLot - A robust dataset for parking lot classification.
-Gildenblat, J. et al. PyTorch library for CAM methods. GitHub repository: https://github.com/jacobgil/pytorch-grad-cam.
+-Almeida et al. (2015). PKLot - A robust dataset for parking lot classification.
+
+-Gildenblat, J. et al. PyTorch library for CAM methods. GitHub repository: https://github.com/jacobgil/pytorch-grad-cam.
