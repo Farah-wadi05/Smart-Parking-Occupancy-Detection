@@ -43,6 +43,19 @@ The trivial baseline predicted all validation images as Empty and achieved 50.00
 
  Kuwait University Test Evaluation
 
+ 
+ Kuwait University Dataset
+
+The project includes parking images collected at Kuwait University.
+
+- Original Images: Images before cropping.
+- Cropped Images: 683 parking-space images after cropping.
+- Frozen Test Set: 321 selected images used for model evaluation.
+
+The dataset is available through Google Drive:
+- Original Images: https://drive.google.com/drive/folders/1zCYGb8c2vN3-RgmAwPSYb-oFTKPRDRnx?usp=drive_link
+  
+- Cropped Images: https://drive.google.com/drive/folders/1BxwyVzlmj_FAEJjs0IOnwcB6Gz_CNyZB?usp=drive_link
 The model was evaluated on a separate Kuwait University test set containing 321 parking-space crops, including 66 Empty and 255 Occupied samples. It achieved 96.26% accuracy, 97.75% Macro-Precision, 90.91% Macro-Recall, and 93.85% Macro-F1. The confusion matrix showed 12 incorrect predictions. All errors were Empty spaces classified as Occupied.
 
  Grad-CAM and Failure Analysis
