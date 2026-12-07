@@ -1,0 +1,10 @@
+{
+    "Accuracy": 0.9626168224299065,
+    "Macro Precision": 0.9775280898876404,
+    "Macro Recall": 0.9090909090909092,
+    "Macro F1-score": 0.9385057471264369,
+    "Test Samples": 321,
+    "Incorrect Predictions": 12,
+    "Total inference time (seconds)": 1.3922,
+    "Average inference time per image (seconds)": 0.004337
+}
