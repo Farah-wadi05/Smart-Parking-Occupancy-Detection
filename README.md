@@ -36,7 +36,20 @@ We use PKLot for training and validation, and plan to use Kuwait University park
 In progress.
 
 ## Evaluation
-In progress.
+
+ Baseline Evaluation
+
+The trivial baseline predicted all validation images as Empty and achieved 50.00% accuracy and 33.33% Macro-F1. The frozen ResNet18 baseline, which uses pretrained ImageNet features and a trained final classification layer, achieved 99.55% accuracy and 99.55% Macro-F1 on the 4,000-image PKLot validation set.
+
+ Kuwait University Test Evaluation
+
+The model was evaluated on a separate Kuwait University test set containing 321 parking-space crops, including 66 Empty and 255 Occupied samples. It achieved 96.26% accuracy, 97.75% Macro-Precision, 90.91% Macro-Recall, and 93.85% Macro-F1. The confusion matrix showed 12 incorrect predictions. All errors were Empty spaces classified as Occupied.
+
+ Grad-CAM and Failure Analysis
+
+Grad-CAM was implemented using the last convolutional block of ResNet18 to visualize the regions influencing an incorrect prediction. The failure analysis identified 12 errors, all involving Empty spaces predicted as Occupied. Nearby vehicles, shadows, lighting conditions, and surrounding objects may have contributed to these errors, although these factors are possible explanations rather than confirmed causes.
+
 
 ## Reference
 Almeida et al. (2015). PKLot - A robust dataset for parking lot classification.
+Gildenblat, J. et al. PyTorch library for CAM methods. GitHub repository: https://github.com/jacobgil/pytorch-grad-cam.
