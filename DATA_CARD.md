@@ -1,4 +1,4 @@
-# PKLot Data Card
+# Smart Parking Occupancy Dataset Card
 
 ## 1. Dataset Summary
 
@@ -139,3 +139,28 @@ https://huggingface.co/datasets/teenygrad/pklot
 Modifications:
 A balanced subset of 24000 images was selected
 and organized into training and validation sets.
+
+## 13. Kuwait University Dataset
+
+Parking images were collected at Kuwait University to evaluate the model on a separate local dataset.
+
+After cropping, 683 parking-space images were obtained. A subset of 321 images was selected as the frozen test set.
+
+| Class | Test Images |
+|---|---:|
+| Occupied | 255 |
+| Empty | 66 |
+| Total | 321 |
+
+## 14. Frozen Test Set
+
+The Kuwait University test set is separate from the PKLot training and validation sets.
+
+The frozen test set is documented in the following repository files:
+
+- test_set_files.txt: List of test images.
+- test_set_sha256.txt: SHA-256 hash of the frozen test list.
+
+The frozen test set must not be used for model training or tuning.
+
+Further details about the collection procedure, labeling, cropping, and the remaining 362 images are pending confirmation.
