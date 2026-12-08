@@ -29,6 +29,15 @@ We use PKLot for training and validation, and Kuwait University parking images f
 - Dataset_Split.csv: Selected image paths, splits, and labels.
 - Example_Images.png: Sample images from both classes.
 - Smart_Parking_Baseline.ipynb: Baseline model code.
+- baseline_results.csv: Comparison of the trivial and pretrained ResNet18 baselines.
+- baseline_comparison.png: Baseline performance comparison.
+- baseline_training_history.csv": Training and validation metrics for each epoch.
+- training_history.png: Training and validation learning curves.
+- confusion_matrices.png: Confusion matrices for both baseline models.
+- resnet_classification_report.csv: Per-class ResNet18 evaluation metrics.
+- trivial_classification_report.csv: Per-class trivial baseline metrics.
+- validation_errors.csv: Misclassified validation samples.
+- validation_predictions.csv: Validation predictions and ground-truth labels.
 - confusion_matrix.png: Confusion matrix.
 - evaluation_metrics.json: Model evaluation results.
 - failure_analysis.csv: Incorrect predictions analysis.
@@ -46,9 +55,31 @@ We use PKLot for training and validation, and Kuwait University parking images f
 5. Run the notebook cells in order.
 
 ## Baseline Models
-- Majority Class Baseline
-- Pretrained ResNet18 with a frozen backbone and a trained classification layer.
+- Constant-Empty Baseline (Trivial Baseline).
+- ImageNet-pretrained ResNet18 with a frozen backbone and a trained final classification layer (Linear Probe).
+Baseline Training
 
+1. Open "Smart_Parking_Baseline.ipynb" in Google Colab.
+2. Enable the GPU runtime.
+3. Upload the prepared PKLot dataset ("PKLot_Prepared.zip").
+4. Update the dataset path if necessary.
+5. Run all notebook cells in order.
+
+Training Configuration
+
+- Architecture: ResNet18
+- Pretrained weights: ImageNet
+- Training samples: 20,000
+- Validation samples: 4,000
+- Input size: 224 × 224
+- Batch size: 64
+- Epochs: 5
+- Optimizer: Adam
+- Loss function: Cross-Entropy Loss
+- Training strategy: Frozen backbone with a trainable classification head.
+- Total parameters: 11,177,538
+- Trainable parameters: 1,026
+  
 ## Evaluation
 
 ### Baseline Evaluation
