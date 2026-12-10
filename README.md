@@ -28,28 +28,29 @@ We use PKLot for training and validation, and Kuwait University parking images f
 
 ## Repository Files
 
-- PKLot_Data_Preparation.ipynb: Dataset preparation code.
-- DATA_CARD.md: Dataset documentation.
-- Dataset_Split.csv: Selected image paths, splits, and labels.
-- Example_Images.png: Sample images from both classes.
-- Smart_Parking_Baseline.ipynb: Baseline model code.
-- baseline_results.csv: Comparison of the trivial and pretrained ResNet18 baselines.
-- baseline_comparison.png: Baseline performance comparison.
-- baseline_training_history.csv": Training and validation metrics for each epoch.
-- training_history.png: Training and validation learning curves.
-- confusion_matrices.png: Confusion matrices for both baseline models.
-- resnet_classification_report.csv: Per-class ResNet18 evaluation metrics.
-- trivial_classification_report.csv: Per-class trivial baseline metrics.
-- validation_errors.csv: Misclassified validation samples.
-- validation_predictions.csv: Validation predictions and ground-truth labels.
-- confusion_matrix.png: Confusion matrix.
-- evaluation_metrics.json: Model evaluation results.
-- failure_analysis.csv: Incorrect predictions analysis.
-- ku_failure_analysis.png: Failure analysis visualization.
-- ku_prediction_gallery.png: KU prediction examples.
-- ku_predictions.csv: KU test predictions.
-- test_set_files.txt: Frozen test image list.
-- test_set_sha256.txt: Frozen test set hash.
+- `PKLot_Data_Preparation.ipynb`: Dataset preparation code.
+- `DATA_CARD.md`: Dataset documentation.
+- `Dataset_Split.csv`: Selected image paths, splits, and labels.
+- `Example_Images.png`: Sample images from both classes.
+- `baseline_results.csv`: Comparison of baseline models.
+- `baseline_comparison.png`: Baseline performance comparison.
+- `baseline_training_history.csv`: Training and validation metrics for each epoch.
+- `training_history.png`: Training and validation learning curves.
+- `resnet_classification_report.csv`: Per-class ResNet18 evaluation metrics.
+- `trivial_classification_report.csv`: Per-class trivial baseline metrics.
+- `validation_errors.csv`: Misclassified validation samples.
+- `validation_predictions.csv`: Validation predictions and ground-truth labels.
+- `evaluation_metrics.json`: Model evaluation results.
+- `ku_confusion_matrix.png`: KU confusion matrix.
+- `ku_error_summary.csv`: Summary of KU prediction errors.
+- `ku_evaluation_metrics.json`: KU evaluation metrics.
+- `ku_final_summary.csv`: Summary of KU evaluation results.
+- `ku_misclassified_images.csv`: Misclassified KU images.
+- `ku_real_errors.csv`: Prediction errors on real KU images.
+- `ku_real_predictions.csv`: Predictions on real KU images.
+- `ku_results_comparison.csv`: Comparison of KU evaluation results.
+- `test_set_files.txt`: Frozen test image list.
+- `test_set_sha256.txt`: Frozen test set hash.
   
 ## Dataset Preparation
 1. Download PKLot from https://huggingface.co/datasets/teenygrad/pklot.
