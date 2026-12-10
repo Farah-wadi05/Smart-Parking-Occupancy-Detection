@@ -1,0 +1,3 @@
+label,predicted_label,Count
+Empty,Occupied,42
+Occupied,Empty,2

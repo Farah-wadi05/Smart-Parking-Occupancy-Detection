@@ -1,0 +1,20 @@
+{
+    "Test Samples": 744,
+    "Accuracy": 0.9409,
+    "Macro Precision": 0.9581,
+    "Macro Recall": 0.8841,
+    "Macro F1-score": 0.914,
+    "Inference Time (ms/image)": 0.921,
+    "Throughput (images/second)": 1086.17,
+    "Confusion Matrix": [
+        [
+            142,
+            42
+        ],
+        [
+            2,
+            558
+        ]
+    ],
+    "Total Misclassified Images": 44
+}

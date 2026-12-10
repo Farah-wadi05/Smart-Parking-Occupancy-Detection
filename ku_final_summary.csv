@@ -1,0 +1,13 @@
+Item,Value
+Real parking-space crops,751
+Confirmed real crops evaluated,744
+Needs Review crops excluded,7
+Augmented copies,249
+Total image files,1000
+Main test Accuracy,0.9409
+Main test Macro-F1,0.9140
+Macro-F1 95% Confidence Interval,0.8822 - 0.9426
+Constant-Empty Accuracy,0.2473
+Constant-Empty Macro-F1,0.1983
+Augmented copies Macro-F1,0.9433
+Real source crops Macro-F1,0.9492
