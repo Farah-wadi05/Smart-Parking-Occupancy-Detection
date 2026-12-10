@@ -32,6 +32,7 @@ We use PKLot for training and validation, and Kuwait University parking images f
 - `DATA_CARD.md`: Dataset documentation.
 - `Dataset_Split.csv`: Selected image paths, splits, and labels.
 - `Example_Images.png`: Sample images from both classes.
+- `Smart_Parking_Occupancy_Classification_Milestone.ipynb`: Main project notebook for model training and evaluation.
 - `baseline_results.csv`: Comparison of baseline models.
 - `baseline_comparison.png`: Baseline performance comparison.
 - `baseline_training_history.csv`: Training and validation metrics for each epoch.
