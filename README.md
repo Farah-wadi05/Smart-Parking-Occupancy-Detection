@@ -13,14 +13,18 @@ The project aims to classify parking spaces as occupied or empty using deep lear
 
 ## Dataset
 
-We use PKLot for training and validation, and Kuwait University parking images for testing.
+We use PKLot for training and validation, and Kuwait University parking images for independent testing.
 
-- Training: 20,000 images
-- Validation: 4,000 images
-- KU cropped images: 683
-- KU frozen test set: 321 images
-- Classes: Occupied and Empty
-- Random seed: 42
+- **Training:** 20,000 images
+- **Validation:** 4,000 images
+- **KU real cropped images:** 751 images
+- **KU images needing review:** 7 images
+- **KU frozen test set:** 744 confirmed images
+  - Empty: 184 images
+  - Occupied: 560 images
+- **Augmented KU copies:** 249 images (excluded from the main test evaluation)
+- **Classes:** Occupied and Empty
+- **Random seed:** 42
 
 ## Repository Files
 
