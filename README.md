@@ -88,35 +88,68 @@ The trivial baseline predicted all validation images as Empty and achieved 50.00
 
 ### Kuwait University Test Evaluation
 
- ### Kuwait University Dataset
+### Kuwait University Dataset
 
-The project includes parking images collected at Kuwait University.
+The project includes parking-space images collected at Kuwait University for independent model evaluation.
 
-- Original Images: Images before cropping.
-- Cropped Images: 683 parking-space images after cropping.
-- Frozen Test Set: 321 selected images used for model evaluation.
+The dataset contains:
+- **Original Cropped Images:** 751 real parking-space crops.
+- **Confirmed Images:** 744 images, including 184 Empty and 560 Occupied samples.
+- **Needs Review:** 7 images excluded from the main evaluation.
+- **Augmented Copies:** 249 additional augmented images generated from existing real crops. These copies are not considered independent test samples.
+
+The dataset is available through Google Drive:
 
 The dataset is available through Google Drive:
 - Original Images: https://drive.google.com/drive/folders/1zCYGb8c2vN3-RgmAwPSYb-oFTKPRDRnx?usp=drive_link
   
-- Cropped Images: https://drive.google.com/drive/folders/1BxwyVzlmj_FAEJjs0IOnwcB6Gz_CNyZB?usp=drive_link
-The model was evaluated on a separate Kuwait University test set containing 321 parking-space crops, including 66 Empty and 255 Occupied samples. It achieved 96.26% accuracy, 97.75% Macro-Precision, 90.91% Macro-Recall, and 93.85% Macro-F1. The confusion matrix showed 12 incorrect predictions. All errors were Empty spaces classified as Occupied.
+- Cropped Images: https://drive.google.com/drive/folders/1YsIOcxsN76Aj2CQ52J_V1WhgYwI-k8-Z?usp=sharing
+  
+- Augmented_Copies : https://drive.google.com/drive/folders/1w8YWzAkmlYdg4E2EfHg3QrwmwovC4TIM?usp=sharing
+### Model Evaluation Results
 
- ### Grad-CAM and Failure Analysis
+The ResNet18 model was evaluated on a separate Kuwait University test set containing 744 confirmed real parking-space crops, including 184 Empty and 560 Occupied samples.
 
-Grad-CAM was implemented using the last convolutional block of ResNet18 to visualize the regions influencing an incorrect prediction. The failure analysis identified 12 errors, all involving Empty spaces predicted as Occupied. Nearby vehicles, shadows, lighting conditions, and surrounding objects may have contributed to these errors, although these factors are possible explanations rather than confirmed causes.
+The model achieved the following results:
 
-## Frozen Test Set
+- **Accuracy:** 94.09%
+- **Macro-Precision:** 95.81%
+- **Macro-Recall:** 88.41%
+- **Macro-F1:** 91.40%
 
-The Kuwait University frozen test set contains 321 images:
-- Occupied: 255 images
-- Empty: 66 images
+The confusion matrix showed 44 incorrect predictions. These included 42 Empty spaces classified as Occupied and 2 Occupied spaces classified as Empty.
 
-The test image list and its SHA-256 hash are stored in:
-- test_set_files.txt
-- test_set_sha256.txt
+The model achieved a 95% bootstrap confidence interval of 0.8822–0.9426 for Macro-F1 and 0.9198–0.9599 for Accuracy.
 
-The frozen test set must not be used for training or model tuning.
+### Grad-CAM and Failure Analysis
+
+Grad-CAM was implemented using the last convolutional block of ResNet18 to visualize the image regions influencing the model's predictions.
+
+The failure analysis identified 44 incorrect predictions. Most errors involved Empty parking spaces classified as Occupied (42 cases), while only 2 Occupied spaces were classified as Empty.
+
+The Grad-CAM visualization suggests that nearby vehicles may influence the model's predictions instead of focusing only on the parking space itself. This is a possible explanation for some classification errors, rather than a confirmed cause.
+
+### Inference Time Evaluation
+
+The model's inference time was measured directly during the forward pass, excluding image loading and preprocessing.
+
+The results were:
+- **Average Inference Time:** 0.921 ms per image.
+- **Throughput:** 1086.17 images per second.
+- **Device:** CUDA GPU.
+
+These results indicate that the model can classify parking-space images efficiently.
+
+### Frozen Test Set
+
+The independent Kuwait University test set contains 744 confirmed real images:
+- **Occupied:** 560 images.
+- **Empty:** 184 images.
+
+The test set manifest is stored in:
+- `test_set_files.txt`
+
+The frozen test set was kept separate from training and model tuning and was used for the final evaluation. Augmented copies were excluded from the main test results to avoid treating modified versions of existing images as independent samples.
 
 ## Next Steps
 
