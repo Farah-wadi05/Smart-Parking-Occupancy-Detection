@@ -60,10 +60,12 @@ We use PKLot for training and validation, and Kuwait University parking images f
 4. Mount Google Drive and update the dataset path if needed.
 5. Run the notebook cells in order.
 
-## Baseline Models
-- Constant-Empty Baseline (Trivial Baseline).
-- ImageNet-pretrained ResNet18 with a frozen backbone and a trained final classification layer (Linear Probe).
-Baseline Training
+## Models
+Constant-Empty Baseline: A trivial classifier that predicts all parking spaces as Empty.
+
+Frozen ResNet18 (Linear Probe): An ImageNet-pretrained ResNet18 with a frozen backbone and a trainable final classification layer.
+
+Fine-Tuned ResNet18: A ResNet18 initialized using the trained frozen baseline weights, with all layers unfrozen and trained using a reduced learning rate and early stopping.
 
 1. Open "Smart_Parking_Baseline.ipynb" in Google Colab.
 2. Enable the GPU runtime.
@@ -71,26 +73,44 @@ Baseline Training
 4. Update the dataset path if necessary.
 5. Run all notebook cells in order.
 
-Training Configuration
+### Training Configuration
 
-- Architecture: ResNet18
-- Pretrained weights: ImageNet
-- Training samples: 20,000
-- Validation samples: 4,000
-- Input size: 224 × 224
-- Batch size: 64
-- Epochs: 5
-- Optimizer: Adam
-- Loss function: Cross-Entropy Loss
-- Training strategy: Frozen backbone with a trainable classification head.
-- Total parameters: 11,177,538
-- Trainable parameters: 1,026
+| Parameter | Frozen ResNet18 | Fine-Tuned ResNet18 |
+|---|---|---|
+| Architecture | ResNet18 | ResNet18 |
+| Initialization | ImageNet weights | Trained frozen baseline |
+| Training samples | 20,000 | 20,000 |
+| Validation samples | 4,000 | 4,000 |
+| Input size | 224 × 224 | 224 × 224 |
+| Batch size | 64 | 64 |
+| Maximum epochs | 5 | 20 |
+| Learning rate | 0.001 | 0.0001 |
+| Optimizer | Adam | Adam |
+| Loss function | Cross-Entropy | Cross-Entropy |
+| Total parameters | 11,177,538 | 11,177,538 |
+| Trainable parameters | 1,026 | 11,177,538 |
+| Early stopping | No | Yes |
+| Patience | N/A | 5 epochs |
+| Monitoring metric | N/A | Validation Macro-F1 |
+| Checkpoint selection | Final epoch | Best validation Macro-F1 |
+| Random seed | 42 | 42 |
+
+The fine-tuned model uses validation Macro-F1 for early stopping and best-checkpoint selection. The independent Kuwait University test set is excluded from training and model tuning.
   
 ## Evaluation
 
-### Baseline Evaluation
+### Model Training
 
-The trivial baseline predicted all validation images as Empty and achieved 50.00% accuracy and 33.33% Macro-F1. The frozen ResNet18 baseline, which uses pretrained ImageNet features and a trained final classification layer, achieved 99.55% accuracy and 99.55% Macro-F1 on the 4,000-image PKLot validation set.
+1. Open the main project notebook in Google Colab.
+2. Enable the GPU runtime.
+3. Upload the prepared PKLot dataset (PKLot_Prepared.zip).
+4. Update the dataset path if necessary.
+5. Run the preprocessing and data-loading cells.
+6. Train and evaluate the Constant-Empty and Frozen ResNet18 baselines.
+7. Load the trained frozen ResNet18 weights.
+8. Unfreeze all model layers and perform full fine-tuning.
+9. Apply early stopping based on validation Macro-F1.
+10. Restore the best model checkpoint for evaluation.
 
 ### Kuwait University Test Evaluation
 
