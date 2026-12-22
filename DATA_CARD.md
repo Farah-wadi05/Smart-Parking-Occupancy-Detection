@@ -140,27 +140,62 @@ Modifications:
 A balanced subset of 24000 images was selected
 and organized into training and validation sets.
 
+
 ## 13. Kuwait University Dataset
 
 Parking images were collected at Kuwait University to evaluate the model on a separate local dataset.
 
-After cropping, 683 parking-space images were obtained. A subset of 321 images was selected as the frozen test set.
+The initial milestone test set contained 321 confirmed parking-space images, including 255 Occupied and 66 Empty images.
 
-| Class | Test Images |
+The expanded final evaluation dataset contains:
+
+- Original real cropped images: 751
+- Confirmed real images: 744
+- Images needing review: 7
+- Augmented copies: 249
+- Total image files: 1,000
+
+### Final KU Test Set Distribution
+
+| Class | Number of Images |
 |---|---:|
-| Occupied | 255 |
-| Empty | 66 |
-| Total | 321 |
+| Occupied | 560 |
+| Empty | 184 |
+| Total | 744 |
 
-## 14. Frozen Test Set
+Only confirmed real images were included in the main KU evaluation.
 
-The Kuwait University test set is separate from the PKLot training and validation sets.
+The seven images needing review were excluded, and the augmented copies were evaluated separately.
 
-The frozen test set is documented in the following repository files:
+The KU dataset was not used for model training, fine-tuning, hyperparameter selection, or Active Learning.
 
-- test_set_files.txt: List of test images.
-- test_set_sha256.txt: SHA-256 hash of the frozen test list.
+## 14. Frozen Test Set and Versioning
 
-The frozen test set must not be used for model training or tuning.
+The Kuwait University test dataset is separate from the PKLot training and validation sets.
 
-Further details about the collection procedure, labeling, cropping, and the remaining 362 images are pending confirmation.
+### Milestone Test Set
+
+- Total images: 321
+- Occupied: 255
+- Empty: 66
+
+### Final Expanded Test Set
+
+- Total images: 744
+- Occupied: 560
+- Empty: 184
+
+The final evaluation manifest is documented in the following repository files:
+
+- `test_set_files.txt`: List of the 744 confirmed test images.
+- `test_set_sha256.txt`: SHA-256 hash of the final test manifest.
+
+**SHA-256:**
+
+`dbeb87ebefa34b741fc127bd43c372ec0764fc5a947ef82463c405269a96274d`
+
+The Frozen ResNet18 and Fine-Tuned ResNet18 models were evaluated using the same 744-image test set.
+
+The final expanded manifest is a separate version from the original milestone test manifest. The original milestone version should be retained for reproducibility.
+
+
