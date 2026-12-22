@@ -1,0 +1,11 @@
+Image Path,True Label,Predicted Label
+/content/val/Empty/PKLot_PKLotSegmented_UFPR04_Cloudy_2013-01-16_Empty_2013-01-16_07_40_03#008.jpg,0,1
+/content/val/Empty/PKLot_PKLotSegmented_UFPR04_Cloudy_2013-01-22_Empty_2013-01-22_13_05_08#009.jpg,0,1
+/content/val/Empty/PKLot_PKLotSegmented_UFPR04_Sunny_2012-12-13_Empty_2012-12-13_18_00_14#015.jpg,0,1
+/content/val/Empty/PKLot_PKLotSegmented_UFPR04_Sunny_2012-12-21_Empty_2012-12-21_11_25_07#013.jpg,0,1
+/content/val/Empty/PKLot_PKLotSegmented_UFPR04_Sunny_2012-12-21_Empty_2012-12-21_12_05_07#015.jpg,0,1
+/content/val/Empty/PKLot_PKLotSegmented_UFPR04_Sunny_2012-12-24_Empty_2012-12-24_10_15_05#015.jpg,0,1
+/content/val/Occupied/PKLot_PKLotSegmented_UFPR04_Rainy_2012-12-11_Occupied_2012-12-11_15_36_07#009.jpg,1,0
+/content/val/Occupied/PKLot_PKLotSegmented_UFPR04_Rainy_2012-12-21_Occupied_2012-12-21_18_30_15#011.jpg,1,0
+/content/val/Occupied/PKLot_PKLotSegmented_UFPR04_Sunny_2012-12-16_Occupied_2012-12-16_16_45_13#010.jpg,1,0
+/content/val/Occupied/PKLot_PKLotSegmented_UFPR04_Sunny_2013-01-22_Occupied_2013-01-22_08_15_03#027.jpg,1,0

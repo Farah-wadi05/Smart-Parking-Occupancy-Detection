@@ -1,0 +1,20 @@
+{
+    "model": "ResNet18",
+    "training_strategy": "Full Fine-Tuning",
+    "learning_rate": 0.0001,
+    "batch_size": 64,
+    "maximum_epochs": 15,
+    "completed_epochs": 15,
+    "early_stopping": true,
+    "patience": 5,
+    "early_stopping_triggered": true,
+    "optimizer": "Adam",
+    "loss_function": "CrossEntropyLoss",
+    "best_epoch": 10,
+    "validation_accuracy": 0.9975,
+    "validation_macro_f1": 0.9974999993749998,
+    "training_time_minutes": 18.73878855307897,
+    "trainable_parameters": 11177538,
+    "correct_predictions": 3990,
+    "incorrect_predictions": 10
+}

@@ -1,0 +1,4 @@
+Model,Accuracy,Macro-F1
+Trivial Baseline,0.5,0.3333333333333333
+Frozen ResNet18,0.9955,0.9955
+Fine-Tuned ResNet18,0.9975,0.9974999993749998
