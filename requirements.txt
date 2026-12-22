@@ -1,0 +1,12 @@
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130
+numpy==2.4.6
+pandas
+matplotlib==3.10.0
+scikit-learn==1.6.1
+Pillow==13.0.0
+tqdm==4.67.3
+grad-cam==1.5.7
+opencv-python-headless==5.1.0.95
+scipy==1.16.3
+ttach==0.0.3
