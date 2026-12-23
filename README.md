@@ -43,7 +43,7 @@ We use PKLot for training and validation, and Kuwait University parking images f
 ### Project Notebooks
 
 - `Smart_Parking_Occupancy_Classification_Milestone.ipynb`: Milestone project notebook.
-- `Smart_Parking_KU_Evaluation.ipynb`: Final project notebook containing model training, fine-tuning, Active Learning, and KU evaluation.
+- `_____Copy_of_Smart_Parking_Occupancy_____.ipynb`: Final project notebook containing model training, fine-tuning, Active Learning, and KU evaluation.
 
 ### Baseline Results
 
