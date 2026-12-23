@@ -66,7 +66,18 @@ We use PKLot for training and validation, and Kuwait University parking images f
 - `fine_tuning_summary.json`: Fine-tuning configuration and final results.
 - `fine_tuning_predictions.csv`: Fine-tuned model validation predictions.
 - `fine_tuning_training_history.png`: Fine-tuning learning curves.
+### Model Checkpoints
 
+The two trained ResNet18 model checkpoints are provided below:
+
+- `resnet18_frozen_baseline.pth` – Frozen ResNet18 baseline model.
+- https://drive.google.com/file/d/1mazCdgUp8FMgMj19kXYnt_xjdIirGVbl/view?usp=sharing
+- `resnet18_fine_tuned_best.pth` – Best-performing Fine-Tuned ResNet18 model.
+- https://drive.google.com/file/d/1_IcVhv_2bDYiETTFsOgadHC6J3Z-pgvK/view?usp=drive_link
+
+These files contain the trained model weights and can be used to load the models for evaluation and prediction.
+
+**Note:** Both checkpoint files are uploaded separately because they could not be attached directly to the README.
 ### Active Learning Results
 
 - `comparison.png`: Active Learning and Random Selection comparison.
